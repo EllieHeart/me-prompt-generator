@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Engineer's Spark: Prompt Generator</title>
+    <link rel="stylesheet" href="style.css"> 
+
+    <style>
+        /* Basic styling for readability */
+        body { font-family: cursive; text-align: center; padding: 50px; }
+        #prompt-display { 
+            margin-top: 30px; 
+            padding: 20px; 
+            border: 2px solid #0ab5e0a4; 
+            min-height: 50px; 
+            font-size: 1.2em; 
+            font-weight: bold;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1.1em;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>The Kinematic Classic Challenge</h1>
+    <p>Click the button to generate a unique design challenge.</p>
+    
+    <button onclick="generatePrompt()">Click me</button>
+    
+    <div id="prompt-display">
+        Your engineering challenge will appear here...
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

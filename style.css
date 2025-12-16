@@ -1,0 +1,87 @@
+/* Color Variables for easy theme changing */
+:root {
+    --color-background: #f3ecec11; /* white */
+    --color-text: #080303f3;      /* Black */
+    --color-accent: #00a2ff77;    /* Light Blue */
+    --font-primary: 'brilliant', 'Transcity', cursive;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: var(--color-accent);
+    font-size: 3.0em;
+    margin-bottom: 5px;
+}
+
+#prompt-display {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 30px 20px;
+    
+    /* Technical Aesthetic */
+    border: 2px solid var(--color-accent); /* Light blue border */
+    box-shadow: 0 0 15px var(--color-accent); /* Subtle glow effect */
+    
+    font-size: 1.4em;
+    font-weight: bold;
+    min-height: 80px; /* Ensures space even when empty */
+    display: flex; /* Centers text vertically */
+    align-items: center;
+    justify-content: center;
+    
+    /* Ensure bolded keywords stand out */
+    line-height: 1.5;
+}
+
+/* Make your bolded keywords from the JS stand out even more */
+#prompt-display strong {
+    color: #FFFFFF; /* Pure white for keywords */
+    text-shadow: 0 0 5px var(--color-accent);
+}
+button {
+    background-color: var(--color-accent);
+    color: var(--color-background);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out; /* Smooth transition for hover */
+    
+    /* Geometric shape for a technical look */
+    border-radius: 4px; 
+}
+
+button:hover {
+    background-color: #FFFFFF; /* Brighten on hover */
+    box-shadow: 0 0 10px var(--color-accent);
+    transform: scale(1.05); /* Slight growth on hover */
+}
+@media (max-width: 768px) {
+    .container {
+        margin: 20px auto;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    #prompt-display {
+        font-size: 1.1em;
+        padding: 20px 10px;
+    }
+}
